@@ -4,7 +4,11 @@ import { NFC } from "nfc-pcsc";
 import { log, logPath } from "./logger.js";
 
 const PORT = 7788;
-const ALLOWED_ORIGINS = ["https://admin.wavetag.cz", "http://localhost:5173"];
+const ALLOWED_ORIGINS = [
+  "https://admin.wavetag.cz",
+  "http://localhost:5173",
+  "https://admin.wavetag.me",
+];
 const CHIPS = {
   0x12: { chip: "NTAG213", capacity: 144 },
   0x3e: { chip: "NTAG215", capacity: 504 },
